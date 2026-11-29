@@ -58,6 +58,6 @@ document
     $("#Loadanimation").fadeOut(500);
  }); */
 
-$(window).on("load", function () {
-  $("#Loadanimation").fadeOut(700);
-});
+// $(window).on("load", function () {
+//   $("#Loadanimation").fadeOut(700);
+// });
